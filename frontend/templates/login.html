@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Login</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    
+    <div class="bg-white w-full max-w-md p-8 rounded-2xl shadow-xl">
+
+        <div class="text-center mb-8">
+
+            <h1 class="text-4xl font-bold text-gray-800">
+                Bienvenido a GymAI
+            </h1>
+
+            <p class="text-gray-500 mt-2">
+                Inicia sesión para continuar
+            </p>
+
+        </div>
+
+        <form>
+
+            <div class="mb-4">
+
+                <label class="block mb-2 font-medium">
+                    Correo electronico
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="correo@mail.com"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-800"
+                > 
+                
+            </div>
+
+            <div class="mb-6">
+
+                <label class="block mb-2 font-medium">
+                    Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="**********"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring_2 focus:ring-gray-800"
+                >
+            </div>
+
+            <button
+                class="w-full bg-gray-900 text-white p-3 rounded-lg hover:bg-gray-800 transition"
+            >
+                Iniciar sesión
+            </button>
+
+        </form>
+
+        <div class="text-center mt-6">
+
+            <a href="#" class="text-gray-600 hover:text-block">
+                ¿Olvidaste tu contraseña?
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
